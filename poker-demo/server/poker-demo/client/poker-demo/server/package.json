@@ -1,0 +1,16 @@
+{
+  "name": "poker-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "poker-demo/server/src/poker-demo/server/src/index.js",
+  "scripts": {
+    "dev": "node --watch poker-demo/server/src/poker-demo/server/src/index.js",
+    "start": "node poker-demo/server/src/poker-demo/server/src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "ws": "^8.18.0",
+    "nanoid": "^5.0.7"
+  }
+}
